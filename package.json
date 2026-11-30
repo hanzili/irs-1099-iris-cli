@@ -1,0 +1,37 @@
+{
+  "name": "irs-1099-iris-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & library for 2026 P.L. 119-21 ($2,000) 1099-NEC/MISC vendor classification, offline EIN/SSN/ITIN structural validation & TTIN masking, and IRS IRIS Pub. 5717 Rev. 9-2026 CSV batch formatting (250-record auto-chunking).",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "irs-1099-iris": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "1099-nec",
+    "irs-iris",
+    "tax-compliance",
+    "accounting",
+    "bookkeeping",
+    "w9",
+    "tin-validator",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://form1099.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/irs-1099-iris-cli.git"
+  }
+}

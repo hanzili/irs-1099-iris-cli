@@ -1,0 +1,20 @@
+Vendor Name,Business Name,Entity Type,Service Category,Payment Method,Box 1a Amount,Box 1b Cash Tips,Box 1c TTOC,Box 1d Overtime,Box 4 Backup Withholding,State Tax Withheld,TIN,TIN Type,W-9 On File,Foreign W-8BEN,Address1,City,State,ZIP,Account Number,Email
+Elena Rostova,Rostova UX Studio,Single-Member LLC,services,ACH,"$18,450.00",0,,0,0,0,46-3829104,EIN,yes,no,84 Beacon St Apt 4B,Boston,MA,02108,VND-1001,elena@rostovaux.example
+Marcus Vance,Vance Brand Photography,Sole Prop,services,ACH,"$7,850.00",0,,0,0,0,,SSN,no,no,312 Washington St,Hoboken,NJ,07030,VND-1002,marcus@vancephoto.example
+Hargrove & Sterling LLP,Hargrove & Sterling Legal PC,C-Corp,legal,Wire,"$14,200.00",0,,0,0,0,13-4829105,EIN,yes,no,140 Broadway Fl 28,New York,NY,10005,VND-1003,billing@hargrovelegal.example
+Apex Cloud Infrastructure Inc.,Apex Cloud Infrastructure Inc.,C-Corp,services,ACH,"$31,500.00",0,,0,0,0,94-3910482,EIN,yes,no,548 Market St,San Francisco,CA,94104,VND-1004,ar@apexcloud.example
+Beacon Hill Catering Crew,Beacon Hill Catering LLC,Partnership,services,Check,"$6,400.00","$1,250.00",35-3031,$480.00,0,0,04-2817364,EIN,yes,no,19 Charles St,Boston,MA,2108,VND-1005,events@beaconcatering.example
+Clara Chen,Clara Chen Consulting,Individual,services,ACH,"$1,450.00",0,,0,0,0,412-58-9201,SSN,yes,no,400 W 15th St,Austin,TX,78701,VND-1006,clara@chenconsulting.example
+Harborview Occupational Clinic PC,Harborview Occupational Clinic PC,S-Corp,medical,Check,"$4,600.00",0,,0,0,0,22-8491023,EIN,yes,no,850 Broad St,Newark,NJ,07102,VND-1007,billing@harborviewclinic.example
+Devon Brooks,Brooks Audio Editing,Sole Prop,services,Check,"$1,150.00",0,,0,$276.00,0,318-44-7029,SSN,yes,no,715 SW Morrison St,Portland,OR,97204,VND-1008,devon@brooksaudio.example
+PixelCraft SaaS Tools,PixelCraft Tools LLC,Single-Member LLC,services,Credit Card,"$9,200.00",0,,0,0,0,81-4029183,EIN,yes,no,1600 Broadway,Denver,CO,80202,VND-1009,billing@pixelcraft.example
+Studio K Design Co.,Studio K Design Co.,Sole Prop,services,PayPal,"$5,100.00",0,,0,0,0,74-5102938,EIN,yes,no,1201 Third Ave,Seattle,WA,98101,VND-1010,hello@studiok.example
+FastTrack Logistics,FastTrack Logistics LP,Partnership,services,Stripe,"$3,800.00",0,,0,0,0,36-9201847,EIN,yes,no,233 S Wacker Dr,Chicago,IL,60601,VND-1011,ap@fasttrack.example
+Lukas Weber,Weber Engineering GmbH,Individual,services,Wire,"$11,000.00",0,,0,0,0,,UNKNOWN,no,yes,Friedrichstrasse 120,Berlin,DE,10117,VND-1012,lukas@weber-eng.example
+Summit Property Holdings LLC,Summit Property Holdings LLC,LLC-Partnership,rent,ACH,"$18,000.00",0,,0,0,0,52-7391042,EIN,yes,no,100 E Pratt St,Baltimore,MD,21201,VND-1013,leases@summitprop.example
+Nadia Patel,Patel Illustration Studio,Sole Prop,services,ACH,"$3,250.00",0,,0,0,0,912-74-3318,ITIN,yes,no,250 Main St,Hartford,CT,06106,VND-1014,nadia@patelstudio.example
+Riverbend Fabrication LLC,Riverbend Fabrication LLC,LLC-S,services,ACH,"$24,000.00",0,,0,0,0,61-4920184,EIN,yes,no,400 W Market St,Louisville,KY,40202,VND-1015,ar@riverbendfab.example
+Owen Gallagher,Gallagher Web Ops,Individual,services,ACH,"$4,900.00",0,,0,0,0,666-12-3456,SSN,yes,no,50 Kennedy Plaza,Providence,RI,02903,VND-1016,owen@gallagherops.example
+Tessa Morales,Morales Security Advisory LLC,Single-Member LLC,services,ACH,"$5,400.00",0,,0,0,0,86-2039481,EIN,yes,no,100 Federal St,Boston,MA,02110,VND-1017,tessa@moralessec.example
+Liam Brooks,Brooks Technical Writing,Sole Prop,services,Check,"$2,750.00",0,,0,0,0,284-61-4910,SSN,yes,no,10 Park St,Concord,NH,03301,VND-1018,liam@brookswriting.example
+Maya Lin,Lin Licensing,Individual,royalties,ACH,$85.00,0,,0,0,0,519-33-8472,SSN,yes,no,200 E Santa Clara St,San Jose,CA,95113,VND-1019,maya@linlicensing.example
