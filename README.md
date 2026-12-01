@@ -1,6 +1,15 @@
 # irs-1099-iris-cli
 
-A zero-dependency, 100% offline Node.js CLI & ESM library (`irs-1099-iris`) for bookkeepers, controllers, accounting engineers, and payroll/AP teams preparing 2026 Form 1099 filings — with **zero PII / TIN network upload**:
+A zero-dependency, 100% offline Node.js CLI & ESM library (`irs-1099-iris`) for bookkeepers, controllers, accounting engineers, and payroll/AP teams preparing 2026 Form 1099 filings — with **zero PII / TIN network upload**.
+
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Reconcile 2026 Form 1099-NEC & 1099-MISC vendor ledgers ($2,000 P.L. 119-21 threshold, Boxes 1a–1d), validate W-9 SSN/EIN/ITIN structure offline, and export auto-chunked IRS IRIS Pub. 5717 250-record CSV batches completely inside browser RAM — zero contractor TINs ever leave your device. Launch **[Form1099Sheet (`https://form1099.hanzilla.co`)](https://form1099.hanzilla.co)**
+
+> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For teammates wanting browser-local IRS IRIS batch ZIPs, 4-tab CPA audit `.xlsx` workbooks & clean Copy B PDFs (0 bytes uploaded): **[Form1099Sheet Free Demo](https://form1099.hanzilla.co)** · **[One-Time Pack ($29, 25 exports, No Subscription)](https://buy.stripe.com/dRm9AV5HX5Eh9Dm7KrgQE0k)** · **[Firm Annual Unlimited ($299/yr, Stripe PDF Invoice)](https://buy.stripe.com/aFa8wR6M1d6JcPy0hZgQE0l)** · Use code **`FIRM20`** at checkout for **20% off**.
+
+**More Local-First Finance Tools:** [All Tools (`tools.hanzilla.co`)](https://tools.hanzilla.co) · [StatementSheet (Bank PDF → Excel)](https://statements.hanzilla.co) · [BookBridge (CSV → QuickBooks `.qbo`)](https://qboconvert.hanzilla.co) · [SuperbillLocal (Zero-PHI Superbills)](https://superbill.hanzilla.co) · [RentRollSheet](https://rentroll.hanzilla.co) · [ASC842Sheet](https://asc842.hanzilla.co) · [CashFlow13Week](https://cashflow13.hanzilla.co) · [CapSheet](https://capsheet.hanzilla.co) · [CostSegSheet](https://costseg.hanzilla.co)
+
+### What It Does
 
 1. **2026 P.L. 119-21 Vendor Eligibility Classifier (`classify`):** Applies the **2026 `$2,000`** reporting threshold (or legacy `--year 2025` **`$600`** rule) to any local vendor payment CSV:
    - Handles Sole Prop, Individual, Single-Member LLC, Partnership, LLC-Partnership, and Trust/Estate reporting.
@@ -14,8 +23,6 @@ A zero-dependency, 100% offline Node.js CLI & ESM library (`irs-1099-iris`) for 
    - Strips `$` and commas (`1234.56`), uses UTF-8 without BOM + CRLF (`\r\n`).
    - Preserves **Northeast leading-zero ZIP codes** (`02108`, `07030`, `06106`) — and repairs Excel-stripped 4-digit ZIPs (`2108` → `02108`).
    - Maps 2026 Form 1099-NEC Boxes **`1a`** (Nonemployee Compensation), **`1b`** (Cash Tips), **`1c`** (TTOC), **`1d`** (Qualified Overtime), **`Box 4`** (Federal Tax Withheld), separated Payer & Recipient address columns, and CF/SF state indicators.
-
-> **Prefer an interactive browser-local 1099-NEC/MISC reconciler, W-9 tracker, and IRS IRIS CSV exporter (zero TINs leave your browser)?** Use **[Form1099Sheet (`https://form1099.hanzilla.co`)](https://form1099.hanzilla.co)**.
 
 ## Quick Usage
 
